@@ -75,4 +75,4 @@ Then open `http://localhost:8080/index.php` in your browser.
 
 ## Live Website URL
 
-- `https://<your-deployed-app-url>` *(Replace with your actual live URL after deployment)*
+https://online-registration-8oar.onrender.com/

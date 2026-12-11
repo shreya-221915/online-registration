@@ -1,0 +1,46 @@
+/* Print Stylesheet for Application Confirmation */
+@media print {
+  .site-header,
+  .site-footer,
+  .no-print,
+  .skip-link {
+    display: none !important;
+  }
+
+  body {
+    background-color: #ffffff !important;
+    color: #000000 !important;
+    font-size: 11pt;
+    line-height: 1.4;
+  }
+
+  .container {
+    max-width: 100%;
+    padding-inline: 0;
+  }
+
+  .page-main {
+    padding: 0;
+  }
+
+  .form-card {
+    box-shadow: none !important;
+    border: 1px solid #cbd5e1 !important;
+    padding: 1rem;
+  }
+
+  .alert-success {
+    background-color: #f8fafc !important;
+    color: #000000 !important;
+    border-color: #cbd5e1 !important;
+  }
+
+  .summary-section {
+    break-inside: avoid;
+    margin-block-end: 1rem;
+  }
+
+  .summary-row:nth-child(even) {
+    background-color: #f8fafc !important;
+  }
+}
